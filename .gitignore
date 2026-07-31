@@ -1,0 +1,13 @@
+.DS_Store
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+
+# Instruments / profiling scratch
+*.trace
+timeline.xctimeline
+
+# Swift Package Manager checkouts (none vendored today)
+.swiftpm/
+.build/

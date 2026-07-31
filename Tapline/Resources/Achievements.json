@@ -1,0 +1,267 @@
+[
+  {
+    "id": "sessions-10",
+    "title": "Warm Hands",
+    "detail": "Complete 10 sessions.",
+    "kind": "totalSessions",
+    "intValue": 10
+  },
+  {
+    "id": "sessions-50",
+    "title": "Regular",
+    "detail": "Complete 50 sessions.",
+    "kind": "totalSessions",
+    "intValue": 50
+  },
+  {
+    "id": "sessions-200",
+    "title": "Dedicated",
+    "detail": "Complete 200 sessions.",
+    "kind": "totalSessions",
+    "intValue": 200
+  },
+  {
+    "id": "sessions-1000",
+    "title": "Lifer",
+    "detail": "Complete 1000 sessions.",
+    "kind": "totalSessions",
+    "intValue": 1000
+  },
+  {
+    "id": "hits-1000",
+    "title": "Thousand Taps",
+    "detail": "Land 1,000 clean hits.",
+    "kind": "totalHits",
+    "intValue": 1000
+  },
+  {
+    "id": "hits-10000",
+    "title": "Ten Thousand",
+    "detail": "Land 10,000 clean hits.",
+    "kind": "totalHits",
+    "intValue": 10000
+  },
+  {
+    "id": "hits-100000",
+    "title": "Hundred Thousand",
+    "detail": "Land 100,000 clean hits.",
+    "kind": "totalHits",
+    "intValue": 100000
+  },
+  {
+    "id": "level-5",
+    "title": "Level 5",
+    "detail": "Reach player level 5.",
+    "kind": "reachLevel",
+    "intValue": 5
+  },
+  {
+    "id": "level-12",
+    "title": "Level 12",
+    "detail": "Reach player level 12.",
+    "kind": "reachLevel",
+    "intValue": 12
+  },
+  {
+    "id": "level-22",
+    "title": "Level 22",
+    "detail": "Reach player level 22.",
+    "kind": "reachLevel",
+    "intValue": 22
+  },
+  {
+    "id": "level-35",
+    "title": "Level 35",
+    "detail": "Reach player level 35.",
+    "kind": "reachLevel",
+    "intValue": 35
+  },
+  {
+    "id": "rank-first-s",
+    "title": "First S",
+    "detail": "Earn your first S rank.",
+    "kind": "reachRank",
+    "rank": "s",
+    "count": 1
+  },
+  {
+    "id": "rank-ten-s",
+    "title": "S Collector",
+    "detail": "Earn ten S ranks.",
+    "kind": "reachRank",
+    "rank": "s",
+    "count": 10
+  },
+  {
+    "id": "rank-first-sss",
+    "title": "First SSS",
+    "detail": "Earn your first SSS rank.",
+    "kind": "reachRank",
+    "rank": "sss",
+    "count": 1
+  },
+  {
+    "id": "combo-25",
+    "title": "Combo 25",
+    "detail": "Reach a 25-hit combo.",
+    "kind": "comboAtLeast",
+    "intValue": 25
+  },
+  {
+    "id": "combo-50",
+    "title": "Combo 50",
+    "detail": "Reach a 50-hit combo.",
+    "kind": "comboAtLeast",
+    "intValue": 50
+  },
+  {
+    "id": "combo-100",
+    "title": "Combo 100",
+    "detail": "Reach a 100-hit combo.",
+    "kind": "comboAtLeast",
+    "intValue": 100
+  },
+  {
+    "id": "accuracy-95",
+    "title": "Sharp",
+    "detail": "Hit 95% accuracy with at least 50 hits.",
+    "kind": "accuracyAtLeast",
+    "doubleValue": 95,
+    "minimumHits": 50
+  },
+  {
+    "id": "accuracy-100",
+    "title": "Perfect Aim",
+    "detail": "Hit 100% accuracy with at least 30 hits.",
+    "kind": "accuracyAtLeast",
+    "doubleValue": 100,
+    "minimumHits": 30
+  },
+  {
+    "id": "reaction-250",
+    "title": "Quick",
+    "detail": "Average reaction under 250 ms in a session.",
+    "kind": "reactionUnderMs",
+    "doubleValue": 250
+  },
+  {
+    "id": "reaction-200",
+    "title": "Faster",
+    "detail": "Average reaction under 200 ms in a session.",
+    "kind": "reactionUnderMs",
+    "doubleValue": 200
+  },
+  {
+    "id": "reaction-170",
+    "title": "Lightning",
+    "detail": "Average reaction under 170 ms in a session.",
+    "kind": "reactionUnderMs",
+    "doubleValue": 170
+  },
+  {
+    "id": "stability-90",
+    "title": "Steady",
+    "detail": "Reach 90 stability in a session.",
+    "kind": "stabilityAtLeast",
+    "doubleValue": 90
+  },
+  {
+    "id": "stability-96",
+    "title": "Metronomic",
+    "detail": "Reach 96 stability in a session.",
+    "kind": "stabilityAtLeast",
+    "doubleValue": 96
+  },
+  {
+    "id": "streak-3",
+    "title": "Three-Day Streak",
+    "detail": "Play three days in a row.",
+    "kind": "dailyStreak",
+    "intValue": 3
+  },
+  {
+    "id": "streak-7",
+    "title": "Week Streak",
+    "detail": "Play seven days in a row.",
+    "kind": "dailyStreak",
+    "intValue": 7
+  },
+  {
+    "id": "streak-30",
+    "title": "Month Streak",
+    "detail": "Play thirty days in a row.",
+    "kind": "dailyStreak",
+    "intValue": 30
+  },
+  {
+    "id": "category-reaction-a",
+    "title": "Reaction Clear",
+    "detail": "Clear a reaction drill at rank A or better.",
+    "kind": "completeCategory",
+    "category": "reaction",
+    "rank": "a"
+  },
+  {
+    "id": "category-precision-a",
+    "title": "Precision Clear",
+    "detail": "Clear a precision drill at rank A or better.",
+    "kind": "completeCategory",
+    "category": "precision",
+    "rank": "a"
+  },
+  {
+    "id": "category-rhythm-a",
+    "title": "Rhythm Clear",
+    "detail": "Clear a rhythm drill at rank A or better.",
+    "kind": "completeCategory",
+    "category": "rhythm",
+    "rank": "a"
+  },
+  {
+    "id": "category-tracking-a",
+    "title": "Tracking Clear",
+    "detail": "Clear a tracking drill at rank A or better.",
+    "kind": "completeCategory",
+    "category": "tracking",
+    "rank": "a"
+  },
+  {
+    "id": "category-control-a",
+    "title": "Control Clear",
+    "detail": "Clear a control drill at rank A or better.",
+    "kind": "completeCategory",
+    "category": "control",
+    "rank": "a"
+  },
+  {
+    "id": "category-sequence-a",
+    "title": "Sequence Clear",
+    "detail": "Clear a sequence drill at rank A or better.",
+    "kind": "completeCategory",
+    "category": "sequence",
+    "rank": "a"
+  },
+  {
+    "id": "category-endurance-a",
+    "title": "Endurance Clear",
+    "detail": "Clear a endurance drill at rank A or better.",
+    "kind": "completeCategory",
+    "category": "endurance",
+    "rank": "a"
+  },
+  {
+    "id": "category-mixed-a",
+    "title": "Mixed Clear",
+    "detail": "Clear a mixed drill at rank A or better.",
+    "kind": "completeCategory",
+    "category": "mixed",
+    "rank": "a"
+  },
+  {
+    "id": "weekly-4",
+    "title": "Weekly Habit",
+    "detail": "Complete four weekly challenges.",
+    "kind": "completeWeeklyChallenges",
+    "intValue": 4
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "category-endurance.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
