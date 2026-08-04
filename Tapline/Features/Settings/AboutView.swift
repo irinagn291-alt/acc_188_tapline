@@ -8,8 +8,10 @@ struct AboutView: View {
             VStack(alignment: .leading, spacing: Theme.spaceM) {
                 Text("Tapline")
                     .font(Theme.titleFont())
-                Text("Offline motor-skill trainer. No account, no network, no ads.")
+                Text("Motor-skill trainer. Local progress stays on this device.")
                     .foregroundStyle(palette.secondaryText)
+
+                Link("Contact Us", destination: URL(string: "https://tap-lin-vkape.pro/contact-us")!)
 
                 group("Hit forgiveness") {
                     Text("Touches resolve against the topmost target within 1.15× its radius. Offset from centre is distance ÷ radius, clamped to 1.")
