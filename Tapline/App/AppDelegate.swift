@@ -2,11 +2,11 @@ import UIKit
 @preconcurrency import Alamofire
 
 final class AppDelegate: NSObject, UIApplicationDelegate {
-
-    func application(_ application: UIApplication,
-                     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
-        AppConfiguration.serverBaseURL = "https://tap-lin-vkape.pro"
-        WebViewUserAgent.install()
+    func application(
+        _ application: UIApplication,
+        didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil
+    ) -> Bool {
+        APIConfig.apply()
         return true
     }
 }
